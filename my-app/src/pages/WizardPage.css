@@ -1,0 +1,44 @@
+.wizard-page {
+  min-height: calc(100vh - 80px);
+  padding: 2rem;
+  background: var(--color-bg);
+}
+
+.wizard-page__container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.wizard-page__content {
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 3rem;
+  align-items: start;
+}
+
+.wizard-page__main {
+  min-width: 0;
+}
+
+.wizard-page__sidebar {
+  position: sticky;
+  top: 100px;
+}
+
+@media (max-width: 1200px) {
+  .wizard-page__content {
+    grid-template-columns: 1fr;
+  }
+
+  .wizard-page__sidebar {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .wizard-page {
+    padding: 1rem;
+    padding-bottom: 200px; /* Space for mobile price estimator */
+  }
+}
+

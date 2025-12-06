@@ -1,0 +1,158 @@
+.price-estimator {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 1.5rem;
+  position: sticky;
+  top: 2rem;
+}
+
+.price-estimator__header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.price-estimator__icon {
+  width: 24px;
+  height: 24px;
+  stroke-width: 2;
+  color: var(--color-primary);
+}
+
+.price-estimator__title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin: 0;
+}
+
+.price-estimator__placeholder {
+  text-align: center;
+  padding: 2rem 1rem;
+  color: var(--color-text-muted);
+  font-size: 0.875rem;
+}
+
+.price-estimator__content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.price-estimator__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.price-estimator__label {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+}
+
+.price-estimator__value {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-text);
+  text-align: right;
+}
+
+.price-estimator__divider {
+  height: 1px;
+  background: var(--color-border);
+  margin: 0.5rem 0;
+}
+
+.price-estimator__rebates {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.price-estimator__rebates-title {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--color-success);
+  margin-bottom: 0.25rem;
+}
+
+.price-estimator__rebate-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+}
+
+.price-estimator__rebate-value {
+  color: var(--color-success);
+  font-weight: 500;
+}
+
+.price-estimator__total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 0.5rem;
+}
+
+.price-estimator__total-label {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.price-estimator__total-value {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.price-estimator__savings {
+  background: linear-gradient(135deg, rgba(var(--color-success-rgb), 0.1) 0%, rgba(var(--color-success-rgb), 0.05) 100%);
+  border: 1px solid rgba(var(--color-success-rgb), 0.2);
+  border-radius: 8px;
+  padding: 0.75rem;
+  text-align: center;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-success);
+  margin-top: 0.5rem;
+}
+
+.price-estimator__privacy {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-border);
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.price-estimator__privacy svg {
+  width: 14px;
+  height: 14px;
+  stroke-width: 2;
+  flex-shrink: 0;
+}
+
+@media (max-width: 1024px) {
+  .price-estimator {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    border-radius: 16px 16px 0 0;
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.15);
+    z-index: 100;
+    max-height: 40vh;
+    overflow-y: auto;
+  }
+}
+

@@ -1,0 +1,392 @@
+.mass-save-page {
+  padding: 2rem;
+  background: var(--color-bg);
+}
+
+.mass-save-page__container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Hero */
+.mass-save-hero {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: linear-gradient(135deg, rgba(var(--color-primary-rgb), 0.1) 0%, rgba(var(--color-accent-rgb), 0.05) 100%);
+  border-radius: 16px;
+  margin-bottom: 4rem;
+}
+
+.mass-save-hero h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--color-text);
+  margin: 0 0 1rem;
+}
+
+.mass-save-hero p {
+  font-size: 1.125rem;
+  color: var(--color-text-muted);
+  max-width: 600px;
+  margin: 0 auto 2rem;
+  line-height: 1.6;
+}
+
+.mass-save-hero__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem 2rem;
+  background: var(--color-primary);
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.mass-save-hero__cta:hover {
+  background: var(--color-primary-dark);
+  transform: translateY(-2px);
+}
+
+/* Sections */
+.mass-save-section {
+  margin-bottom: 4rem;
+}
+
+.mass-save-section h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin: 0 0 1rem;
+}
+
+.mass-save-section__intro {
+  font-size: 1rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  margin: 0 0 2rem;
+}
+
+.mass-save-section__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+/* Cards */
+.mass-save-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.mass-save-card h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 0 0 1rem;
+}
+
+.mass-save-card p {
+  font-size: 0.9375rem;
+  color: var(--color-text-muted);
+  margin: 0 0 1rem;
+  line-height: 1.5;
+}
+
+.mass-save-card ul {
+  margin: 0;
+  padding-left: 1.25rem;
+  font-size: 0.9375rem;
+  color: var(--color-text-muted);
+}
+
+.mass-save-card li {
+  margin-bottom: 0.5rem;
+}
+
+.mass-save-card__detail {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-top: 1px solid var(--color-border);
+  font-size: 0.9375rem;
+}
+
+.mass-save-card__detail span:first-child {
+  color: var(--color-text-muted);
+}
+
+.mass-save-card__detail span:last-child {
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+/* Rebate Table */
+.rebate-table {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.rebate-table__header,
+.rebate-table__row {
+  display: grid;
+  grid-template-columns: 1fr repeat(3, 120px);
+  padding: 1rem 1.5rem;
+}
+
+.rebate-table__header {
+  background: rgba(var(--color-primary-rgb), 0.05);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--color-text-muted);
+}
+
+.rebate-table__row {
+  border-top: 1px solid var(--color-border);
+  font-size: 0.9375rem;
+}
+
+.rebate-table__row span:first-child {
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.rebate-table__row span:not(:first-child) {
+  color: var(--color-success);
+  font-weight: 600;
+}
+
+/* Fuel Switch Grid */
+.fuel-switch-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.fuel-switch-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+}
+
+.fuel-switch-card__icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.fuel-switch-card h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 0 0 0.5rem;
+}
+
+.fuel-switch-card__amount {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-success);
+}
+
+/* Federal Credit */
+.federal-credit {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 2rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 2rem;
+}
+
+.federal-credit__highlight {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-accent) 100%);
+  border-radius: 12px;
+  color: white;
+}
+
+.federal-credit__percentage {
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+.federal-credit__text {
+  font-size: 0.875rem;
+  opacity: 0.9;
+}
+
+.federal-credit__details p {
+  font-size: 1rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  margin: 0 0 1rem;
+}
+
+.federal-credit__details p:last-child {
+  margin: 0;
+}
+
+/* Income Table */
+.income-table {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  overflow: hidden;
+  max-width: 400px;
+}
+
+.income-table__header,
+.income-table__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 1rem 1.5rem;
+}
+
+.income-table__header {
+  background: rgba(var(--color-primary-rgb), 0.05);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--color-text-muted);
+}
+
+.income-table__row {
+  border-top: 1px solid var(--color-border);
+  font-size: 0.9375rem;
+}
+
+.income-table__row span:first-child {
+  color: var(--color-text-muted);
+}
+
+.income-table__row span:last-child {
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+/* Help Grid */
+.help-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.help-item {
+  text-align: center;
+  padding: 2rem;
+}
+
+.help-item__icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 1rem;
+  background: rgba(var(--color-primary-rgb), 0.1);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.help-item__icon svg {
+  width: 28px;
+  height: 28px;
+  stroke-width: 2;
+  color: var(--color-primary);
+}
+
+.help-item h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 0 0 0.5rem;
+}
+
+.help-item p {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* CTA */
+.mass-save-cta {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: var(--color-primary);
+  border-radius: 16px;
+}
+
+.mass-save-cta h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: white;
+  margin: 0 0 0.75rem;
+}
+
+.mass-save-cta p {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.8);
+  margin: 0 0 2rem;
+}
+
+.mass-save-cta__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 1rem 2rem;
+  background: white;
+  color: var(--color-primary);
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.mass-save-cta__btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.mass-save-cta__btn svg {
+  width: 20px;
+  height: 20px;
+  stroke-width: 2;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .mass-save-section__grid,
+  .fuel-switch-grid,
+  .help-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .federal-credit {
+    grid-template-columns: 1fr;
+  }
+
+  .rebate-table__header,
+  .rebate-table__row {
+    grid-template-columns: 1fr repeat(3, 80px);
+    padding: 0.75rem 1rem;
+    font-size: 0.8125rem;
+  }
+}
+

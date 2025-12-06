@@ -1,0 +1,131 @@
+.progress-bar {
+  padding: 1.5rem 0;
+  margin-bottom: 2rem;
+}
+
+.progress-bar__container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+}
+
+.progress-bar__step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: default;
+  transition: all 0.2s ease;
+}
+
+.progress-bar__step.clickable {
+  cursor: pointer;
+}
+
+.progress-bar__step.clickable:hover .progress-bar__step-circle {
+  transform: scale(1.1);
+}
+
+.progress-bar__step-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--color-surface);
+  border: 3px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  transition: all 0.3s ease;
+}
+
+.progress-bar__step.current .progress-bar__step-circle {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: white;
+  box-shadow: 0 0 0 4px rgba(var(--color-primary-rgb), 0.2);
+}
+
+.progress-bar__step.completed .progress-bar__step-circle {
+  background: var(--color-success);
+  border-color: var(--color-success);
+  color: white;
+}
+
+.progress-bar__check {
+  width: 18px;
+  height: 18px;
+  stroke-width: 3;
+}
+
+.progress-bar__step-name {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  font-weight: 500;
+  text-align: center;
+  max-width: 70px;
+}
+
+.progress-bar__step.current .progress-bar__step-name {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.progress-bar__step.completed .progress-bar__step-name {
+  color: var(--color-success);
+}
+
+.progress-bar__connector {
+  width: 40px;
+  height: 3px;
+  background: var(--color-border);
+  margin: 0 0.25rem;
+  margin-bottom: 1.5rem;
+  transition: background 0.3s ease;
+}
+
+.progress-bar__connector.completed {
+  background: var(--color-success);
+}
+
+/* Mobile view */
+.progress-bar__mobile {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .progress-bar__container {
+    display: none;
+  }
+
+  .progress-bar__mobile {
+    display: block;
+  }
+
+  .progress-bar__mobile-text {
+    display: block;
+    text-align: center;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--color-text);
+    margin-bottom: 0.75rem;
+  }
+
+  .progress-bar__mobile-bar {
+    height: 8px;
+    background: var(--color-surface);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+
+  .progress-bar__mobile-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--color-success) 0%, var(--color-primary) 100%);
+    border-radius: 4px;
+    transition: width 0.3s ease;
+  }
+}
+
